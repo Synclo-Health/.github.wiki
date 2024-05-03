@@ -1,0 +1,1 @@
+Copy Rights @Synclo 2024
